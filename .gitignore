@@ -1,0 +1,7 @@
+/target
+*.pdb
+/dist
+/dist-fast
+
+# Upstream automation is not used by this fork
+/.github/workflows/
