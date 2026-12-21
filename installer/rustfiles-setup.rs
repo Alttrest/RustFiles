@@ -7,6 +7,7 @@ fn main(){
         for (name,data) in [
             ("setup.ps1",include_bytes!("rustfiles-setup.ps1").as_slice()),
             ("gallery.png",include_bytes!("gallery.png").as_slice()),
+            ("brand.png",include_bytes!("../crates/app/assets/brand/arke-96.png").as_slice()),
             ("rustfiles.exe",include_bytes!(env!("RUSTFILES_BINARY")).as_slice()),
             ("RustFiles-source.zip",include_bytes!(env!("RUSTFILES_SOURCE")).as_slice()),
             ("LICENSE",include_bytes!("../LICENSE").as_slice()),
