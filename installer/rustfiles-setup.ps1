@@ -1,4 +1,4 @@
-﻿param([Parameter(Mandatory=$true)][string]$Payload)
+param([Parameter(Mandatory=$true)][string]$Payload)
 $ErrorActionPreference='Stop'
 Add-Type -AssemblyName System.Windows.Forms,System.Drawing
 try {
