@@ -248,37 +248,37 @@ ctx.split_off:
   pl: Wróć do jednego okienka
   uk: Повернутися до однієї панелі
 menu.set_background:
-  en: Set as Arke background
-  zh-TW: "設為 Arke 背景"
-  zh-CN: 设为 Arke 背景
-  de: Als Arke-Hintergrund festlegen
-  es: Establecer como fondo de Arke
-  pt-BR: Definir como plano de fundo do Arke
-  ja: Arke の背景に設定
-  ru: "Сделать фоном Arke"
-  fr: "Définir comme arrière-plan d'Arke"
-  ko: "Arke 배경으로 설정"
-  th: "ตั้งเป็นพื้นหลังของ Arke"
-  vi: Đặt làm nền của Arke
-  it: Imposta come sfondo di Arke
-  pl: Ustaw jako tło Arke
-  uk: Зробити фоном Arke
+  en: Set as RustFiles background
+  zh-TW: "設為 RustFiles 背景"
+  zh-CN: 设为 RustFiles 背景
+  de: Als RustFiles-Hintergrund festlegen
+  es: Establecer como fondo de RustFiles
+  pt-BR: Definir como plano de fundo do RustFiles
+  ja: RustFiles の背景に設定
+  ru: "Сделать фоном RustFiles"
+  fr: "Définir comme arrière-plan d'RustFiles"
+  ko: "RustFiles 배경으로 설정"
+  th: "ตั้งเป็นพื้นหลังของ RustFiles"
+  vi: Đặt làm nền của RustFiles
+  it: Imposta come sfondo di RustFiles
+  pl: Ustaw jako tło RustFiles
+  uk: Зробити фоном RustFiles
 menu.import_settings:
-  en: Import as Arke settings
-  zh-TW: 匯入 Arke 設定
-  zh-CN: 导入 Arke 设置
-  de: Als Arke-Einstellungen importieren
-  es: Importar como configuración de Arke
-  pt-BR: Importar como configurações do Arke
-  ja: Arke の設定としてインポート
-  ru: "Импортировать как параметры Arke"
-  fr: "Importer comme paramètres d'Arke"
-  ko: "Arke 설정으로 가져오기"
-  th: "นำเข้าเป็นการตั้งค่าของ Arke"
-  vi: Nhập làm cài đặt Arke
-  it: Importa come impostazioni di Arke
-  pl: Importuj jako ustawienia Arke
-  uk: Імпортувати як налаштування Arke
+  en: Import as RustFiles settings
+  zh-TW: 匯入 RustFiles 設定
+  zh-CN: 导入 RustFiles 设置
+  de: Als RustFiles-Einstellungen importieren
+  es: Importar como configuración de RustFiles
+  pt-BR: Importar como configurações do RustFiles
+  ja: RustFiles の設定としてインポート
+  ru: "Импортировать как параметры RustFiles"
+  fr: "Importer comme paramètres d'RustFiles"
+  ko: "RustFiles 설정으로 가져오기"
+  th: "นำเข้าเป็นการตั้งค่าของ RustFiles"
+  vi: Nhập làm cài đặt RustFiles
+  it: Importa come impostazioni di RustFiles
+  pl: Importuj jako ustawienia RustFiles
+  uk: Імпортувати як налаштування RustFiles
 openwith.title:
   en: Open with
   zh-TW: 「以…開啟」的程式
@@ -1452,53 +1452,53 @@ tray.open:
   pl: Nowe okno
   uk: Створити вікно
 tray.takeover:
-  en: Open folders in Arke
-  zh-TW: 用 Arke 開啟資料夾
-  zh-CN: 用 Arke 打开文件夹
-  de: Ordner in Arke öffnen
-  es: Abrir carpetas en Arke
-  pt-BR: Abrir pastas no Arke
-  ja: フォルダーを Arke で開く
-  ru: "Открывать папки в Arke"
-  fr: "Ouvrir les dossiers dans Arke"
-  ko: "Arke에서 폴더 열기"
-  th: "เปิดโฟลเดอร์ใน Arke"
-  vi: Mở thư mục bằng Arke
-  it: Apri le cartelle in Arke
-  pl: Otwieraj foldery w Arke
-  uk: Відкривати папки в Arke
+  en: Open folders in RustFiles
+  zh-TW: 用 RustFiles 開啟資料夾
+  zh-CN: 用 RustFiles 打开文件夹
+  de: Ordner in RustFiles öffnen
+  es: Abrir carpetas en RustFiles
+  pt-BR: Abrir pastas no RustFiles
+  ja: フォルダーを RustFiles で開く
+  ru: "Открывать папки в RustFiles"
+  fr: "Ouvrir les dossiers dans RustFiles"
+  ko: "RustFiles에서 폴더 열기"
+  th: "เปิดโฟลเดอร์ใน RustFiles"
+  vi: Mở thư mục bằng RustFiles
+  it: Apri le cartelle in RustFiles
+  pl: Otwieraj foldery w RustFiles
+  uk: Відкривати папки в RustFiles
 tray.quit:
-  en: Quit Arke
-  zh-TW: 結束 Arke
-  zh-CN: 退出 Arke
-  de: Arke beenden
-  es: Salir de Arke
-  pt-BR: Sair do Arke
-  ja: Arke を終了
-  ru: "Выйти из Arke"
-  fr: "Quitter Arke"
-  ko: "Arke 종료"
-  th: "ออกจาก Arke"
-  vi: Thoát Arke
-  it: Esci da Arke
-  pl: Zakończ Arke
-  uk: Вийти з Arke
+  en: Quit RustFiles
+  zh-TW: 結束 RustFiles
+  zh-CN: 退出 RustFiles
+  de: RustFiles beenden
+  es: Salir de RustFiles
+  pt-BR: Sair do RustFiles
+  ja: RustFiles を終了
+  ru: "Выйти из RustFiles"
+  fr: "Quitter RustFiles"
+  ko: "RustFiles 종료"
+  th: "ออกจาก RustFiles"
+  vi: Thoát RustFiles
+  it: Esci da RustFiles
+  pl: Zakończ RustFiles
+  uk: Вийти з RustFiles
 tray.update:
-  en: "Update to Arke %{version}"
-  zh-TW: "更新到 Arke %{version}"
-  zh-CN: "更新到 Arke %{version}"
-  de: Auf Arke %{version} aktualisieren
-  es: Actualizar a Arke %{version}
-  pt-BR: Atualizar para o Arke %{version}
-  ja: Arke %{version} に更新
-  ru: "Обновить до Arke %{version}"
-  fr: "Mettre à jour vers Arke %{version}"
-  ko: "Arke %{version}(으)로 업데이트"
-  th: "อัปเดตเป็น Arke %{version}"
-  vi: Cập nhật lên Arke %{version}
-  it: Aggiorna ad Arke %{version}
-  pl: Zaktualizuj do Arke %{version}
-  uk: Оновити до Arke %{version}
+  en: "Update to RustFiles %{version}"
+  zh-TW: "更新到 RustFiles %{version}"
+  zh-CN: "更新到 RustFiles %{version}"
+  de: Auf RustFiles %{version} aktualisieren
+  es: Actualizar a RustFiles %{version}
+  pt-BR: Atualizar para o RustFiles %{version}
+  ja: RustFiles %{version} に更新
+  ru: "Обновить до RustFiles %{version}"
+  fr: "Mettre à jour vers RustFiles %{version}"
+  ko: "RustFiles %{version}(으)로 업데이트"
+  th: "อัปเดตเป็น RustFiles %{version}"
+  vi: Cập nhật lên RustFiles %{version}
+  it: Aggiorna ad RustFiles %{version}
+  pl: Zaktualizuj do RustFiles %{version}
+  uk: Оновити до RustFiles %{version}
 menu.host_blocked:
   en: "The Windows menu was blocked (usually by antivirus)"
   zh-TW: "Windows 選單遭到封鎖（通常是防毒軟體）"
@@ -2257,7 +2257,7 @@ menu.add_to_shelf:
   it: Aggiungi allo scaffale
   pl: Dodaj do półki
   uk: Додати на полицю
-# ─── Access keys of Arke's own context menus: the letter only, in every language. The key is the
+# ─── Access keys of RustFiles's own context menus: the letter only, in every language. The key is the
 # first such letter in the matching menu.* label (the key names are in the access_tests of
 # explorer/menu/access.rs); Chinese and Japanese write it after the text, as "(C)". "-" is no key.
 # Within one menu level every letter must differ (a unit test checks it for each language).

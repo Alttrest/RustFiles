@@ -1,10 +1,10 @@
-param([Parameter(Mandatory=$true)][string]$Payload)
+﻿param([Parameter(Mandatory=$true)][string]$Payload)
 $ErrorActionPreference='Stop'
 Add-Type -AssemblyName System.Windows.Forms,System.Drawing
 try {
     $form=New-Object Windows.Forms.Form
     $form.Text='RustFiles Kurulum'
-    $form.ClientSize=New-Object Drawing.Size(560,350)
+    $form.ClientSize=New-Object Drawing.Size(560,540)
     $form.StartPosition='CenterScreen'
     $form.FormBorderStyle='FixedDialog'
     $form.MaximizeBox=$false
@@ -56,7 +56,26 @@ try {
     $running=Get-Process rustfiles -ErrorAction SilentlyContinue | Where-Object {try {$_.Path -eq $exe} catch {$false}}
     if($running){throw 'Güncellemeden önce RustFiles uygulamasını kapatın.'}
     [IO.Directory]::CreateDirectory($dir) | Out-Null
-    foreach($name in $files){Copy-Item -LiteralPath (Join-Path $Payload $name) -Destination (Join-Path $dir $name) -Force}
+    $progress=New-Object Windows.Forms.Form
+    $progress.Text='RustFiles kuruluyor'
+    $progress.ClientSize=New-Object Drawing.Size(520,215)
+    $progress.StartPosition='CenterScreen'
+    $progress.FormBorderStyle='FixedDialog'
+    $preview=New-Object Windows.Forms.PictureBox
+    $preview.SetBounds(12,8,496,152)
+    $preview.SizeMode='Zoom'
+    $preview.Image=[Drawing.Image]::FromFile((Join-Path $Payload 'gallery.png'))
+    $progress.Controls.Add($preview)
+    $bar=New-Object Windows.Forms.ProgressBar
+    $bar.SetBounds(12,180,496,20)
+    $progress.Controls.Add($bar)
+    $progress.Show()
+    $i=0
+    foreach($name in $files){Copy-Item -LiteralPath (Join-Path $Payload $name) -Destination (Join-Path $dir $name) -Force
+        $i++; $bar.Value=[int](100*$i/$files.Count)
+        [Windows.Forms.Application]::DoEvents()
+    }
+    $progress.Close();$progress.Dispose()
     if($shortcut.Checked){
         $ws=New-Object -ComObject WScript.Shell
         $link=$ws.CreateShortcut((Join-Path ([Environment]::GetFolderPath('DesktopDirectory')) 'RustFiles.lnk'))

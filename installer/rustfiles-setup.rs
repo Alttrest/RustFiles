@@ -6,6 +6,7 @@ fn main(){
         fs::create_dir_all(&dir)?;
         for (name,data) in [
             ("setup.ps1",include_bytes!("rustfiles-setup.ps1").as_slice()),
+            ("gallery.png",include_bytes!("gallery.png").as_slice()),
             ("rustfiles.exe",include_bytes!(env!("RUSTFILES_BINARY")).as_slice()),
             ("RustFiles-source.zip",include_bytes!(env!("RUSTFILES_SOURCE")).as_slice()),
             ("LICENSE",include_bytes!("../LICENSE").as_slice()),
