@@ -1420,7 +1420,7 @@ impl Default for Settings {
             favorite_names: crate::place_names::Names::new(),
             favorite_files: Vec::new(),
             theme: ThemeMode::default(),
-            accent: Accent::default(),
+            accent: Accent::Color(0x2789d2),
             tint: Tint::default(),
             material: Material::default(),
             dark_shade: DarkShade::default(),

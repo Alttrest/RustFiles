@@ -1,90 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
-    <!-- Shapes, reused for fills, clips and highlights -->
-    <path id="folderShape"
-      d="M30 51 H82 Q88 51 92 56 L100 67 H172 Q186 67 186 81 V184 Q186 198 172 198 H30 Q16 198 16 184 V65 Q16 51 30 51 Z"/>
-    <!-- Wing kept within the folder's width so the folder can fill most of the canvas; its tips
-         brought 10% lower (about the folder's bottom right corner, so its side stays on the
-         folder's edge), so the drawing can sit higher on the canvas (#1012) -->
-    <path id="wingShape" transform="translate(186 198) scale(1 0.9) translate(-186 -198)"
-      d="M74 198
-         C106 127.4 143.3 86.1 181.3 69.5
-         C193.6 60.2 200.6 46.8 200.1 24
-         C203.7 50.9 198.2 71.6 183.3 84
-         Q194 77.8 207.7 79.9
-         C208.1 102.6 199.4 112.9 186 117.1
-         Q196.5 115 208 117.1
-         C203.6 133.6 195.9 141.9 186 146
-         V184 Q186 198 172 198 Z"/>
-    <clipPath id="folderClip"><use href="#folderShape"/></clipPath>
-    <clipPath id="wingClip"><use href="#wingShape"/></clipPath>
-
-    <!-- Folder: deeper terracotta, lit from the top left -->
-    <linearGradient id="folder" x1="0" y1="0" x2="0.35" y2="1">
-      <stop offset="0" stop-color="#CE5C3C"/>
-      <stop offset="1" stop-color="#983822"/>
+    <linearGradient id="back" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#50d6db"/><stop offset="1" stop-color="#177b9e"/>
     </linearGradient>
-    <!-- Soft inner bevel along the folder's top edge -->
-    <linearGradient id="folderBevel" gradientUnits="userSpaceOnUse" x1="0" y1="51" x2="0" y2="89">
-      <stop offset="0" stop-color="#FFD9C4" stop-opacity="0.75"/>
-      <stop offset="0.35" stop-color="#FFD9C4" stop-opacity="0.18"/>
-      <stop offset="1" stop-color="#FFD9C4" stop-opacity="0"/>
+    <linearGradient id="face" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#49bfe5"/><stop offset=".52" stop-color="#2789d2"/><stop offset="1" stop-color="#3155a9"/>
     </linearGradient>
-    <!-- Slight darkening toward the folder's bottom edge -->
-    <linearGradient id="folderBase" gradientUnits="userSpaceOnUse" x1="0" y1="170" x2="0" y2="198">
-      <stop offset="0" stop-color="#3A1206" stop-opacity="0"/>
-      <stop offset="1" stop-color="#3A1206" stop-opacity="0.16"/>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#d7fbff" stop-opacity=".34"/><stop offset="1" stop-color="#d7fbff" stop-opacity="0"/>
     </linearGradient>
-
-    <!-- Wing: darker at the root inside the folder, brightest at the tips -->
-    <linearGradient id="wing" gradientUnits="userSpaceOnUse" x1="80" y1="198" x2="200.1" y2="24">
-      <stop offset="0" stop-color="#D3613C"/>
-      <stop offset="0.5" stop-color="#EC7E51"/>
-      <stop offset="1" stop-color="#F9A979"/>
-    </linearGradient>
-    <!-- Curvature: the wing turns slightly darker away from its leading edge -->
-    <linearGradient id="wingTurn" gradientUnits="userSpaceOnUse" x1="160.4" y1="81.9" x2="197" y2="138.2">
-      <stop offset="0" stop-color="#3A1206" stop-opacity="0"/>
-      <stop offset="1" stop-color="#3A1206" stop-opacity="0.13"/>
-    </linearGradient>
-    <!-- Highlight on the leading edge, strongest toward the tip -->
-    <linearGradient id="wingEdge" gradientUnits="userSpaceOnUse" x1="96" y1="159" x2="200.1" y2="24">
-      <stop offset="0" stop-color="#FFF1E8" stop-opacity="0"/>
-      <stop offset="0.6" stop-color="#FFF1E8" stop-opacity="0.45"/>
-      <stop offset="1" stop-color="#FFF1E8" stop-opacity="0.8"/>
-    </linearGradient>
-
-    <filter id="soft" x="-10%" y="-10%" width="120%" height="120%">
-      <feGaussianBlur stdDeviation="0.7"/>
-    </filter>
-    <filter id="castBlur" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="3.2"/>
-    </filter>
-    <!-- Soft shadow under the whole icon -->
-    <filter id="ground" x="-20%" y="-20%" width="140%" height="150%">
-      <feDropShadow dx="0" dy="4" stdDeviation="4.5" flood-color="#3A1408" flood-opacity="0.2"/>
-    </filter>
   </defs>
-
-  <!-- Placed so the drawing's visual mass sits where File Explorer's folder icon's does: about
-       0.6 px below the center at 24 px. Drawn lower, beside the taskbar's other icons it read as
-       a step lower and smaller (#1012). -->
-  <g transform="translate(9 -17) translate(128 128) scale(0.95) translate(-128 -128) translate(-12 -10.75) scale(1.25)" filter="url(#ground)">
-    <!-- Folder -->
-    <use href="#folderShape" fill="url(#folder)"/>
-    <g clip-path="url(#folderClip)">
-      <rect x="0" y="160" width="256" height="60" fill="url(#folderBase)"/>
-      <use href="#folderShape" fill="none" stroke="url(#folderBevel)" stroke-width="3.5" filter="url(#soft)"/>
-      <!-- Shadow of the wing, falling only on the folder -->
-      <use href="#wingShape" fill="#3A1206" fill-opacity="0.42" transform="translate(-3 2)" filter="url(#castBlur)"/>
-    </g>
-
-    <!-- Wing -->
-    <use href="#wingShape" fill="url(#wing)"/>
-    <g clip-path="url(#wingClip)">
-      <use href="#wingShape" fill="url(#wingTurn)"/>
-      <path fill="none" stroke="url(#wingEdge)" transform="translate(186 198) scale(1 0.9) translate(-186 -198)" stroke-width="4" stroke-linecap="round" filter="url(#soft)"
-        d="M74 198 C106 127.4 143.3 86.1 181.3 69.5 C193.6 60.2 200.6 46.8 200.1 24"/>
-    </g>
-  </g>
+  <path d="M29 67 Q29 55 42 55 H87 Q94 55 99 61 L113 76 H211 Q226 76 226 91 V190 Q226 204 211 204 H42 Q29 204 29 190 Z" fill="url(#back)"/>
+  <path d="M28 99 Q28 86 42 86 H211 Q228 86 226 104 L216 190 Q214 207 198 207 H47 Q32 207 30 191 Z" fill="url(#face)"/>
+  <path d="M42 88 H210 Q221 88 223 98 H31 Q32 88 42 88Z" fill="url(#shine)"/>
+  <path d="M47 203 H198 Q211 203 214 192" fill="none" stroke="#173e91" stroke-opacity=".45" stroke-width="3" stroke-linecap="round"/>
+  <path d="M91 111 H135 Q160 111 160 134 Q160 150 146 156 L166 181 H143 L125 159 H110 V181 H91 Z M110 128 V143 H134 Q141 143 141 135 Q141 128 134 128 Z" fill="#e8fbff" fill-rule="evenodd"/>
 </svg>
